@@ -1,0 +1,55 @@
+<%- include("templates/header", {titulo:"INICIO"}) %>
+<%
+	var a=5
+	var b=2
+	var suma=a+b
+%>
+<div class="alert alert-primary">La suma es: <%=suma%></div>
+<h1> <%=nombre%></h1>		
+	<h2><%= grupo %></h2>
+	<ul>
+		<% desayunos.forEach(desayuno => { %>
+			<li><%= desayuno %></li>
+	                          	<% }) %>
+	</ul>
+
+<table class="table table-striped-columns">
+	<thead>
+		<tr>
+			<th>Desayuno</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+		<% desayunos.forEach(desayuno => { %>
+			
+				<td><%= desayuno %></td>
+			
+		<% }) %>
+		</tr>
+	</tbody>
+</table>
+
+<table class="table table-striped-columns">
+	<thead>
+		<tr>
+			<th>Desayuno</th>
+		</tr>
+	</thead>
+	<tbody>
+		
+		<% desayunos.forEach(desayuno => { %>
+    <tr>   
+            <td><%= desayuno %></td>
+    </tr>
+	<% }) %>
+		
+	</tbody>
+</table>
+
+
+
+<a href="/abc/<%=nombre%>" class="btn btn-primary" >PASAR NOMBRE</a>
+
+
+<%- include("templates/footer") %>
